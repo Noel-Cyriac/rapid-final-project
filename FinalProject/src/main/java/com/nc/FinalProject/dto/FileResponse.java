@@ -1,0 +1,15 @@
+package com.nc.FinalProject.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+
+import java.time.LocalDateTime;
+
+@Data
+@AllArgsConstructor
+public class FileResponse {
+    private Long id;
+    private String fileName;
+    private Long size;
+    private LocalDateTime uploadedAt;
+}
